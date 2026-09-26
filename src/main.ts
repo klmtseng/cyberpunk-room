@@ -632,14 +632,16 @@ async function boot() {
   const os = new CyberOS({
     setWeather,
     getWeather: () => weatherLevel,
-    cycleNeon: () => props.neonSign.cycle(),
-    toggleCurtain: () => props.curtain.toggle(),
-    cycleHolo: () => props.holo.cycle(),
+    // registered devices mutate through RoomState only (see registerDevice above);
+    // calling the prop directly leaves the store stale and breaks #room= sharing
+    cycleNeon: () => String(roomState.advance('neon')),
+    toggleCurtain: () => roomState.advance('curtain') === true,
+    cycleHolo: () => String(roomState.advance('holo')),
     toggleLantern: () => lantern?.toggle() ?? false,
     cycleDeskLantern: () => deskLantern?.cycle() ?? t('rpc.not.loaded'),
     cycleMosaic: () => mosaic?.reveal() ?? t('rpc.not.loaded'),
     cycleHoloTint: () => props.tv.cycleHoloTint(),
-    toggleCounterPendants: () => props.counterPendants.toggle(),
+    toggleCounterPendants: () => roomState.advance('pendants') === true,
     toggleDND: () => toggleDND(),
     cycleProjector: () => room.starProjector.cycle(),
     toggleFridge: () => room.fridge.toggle(),
@@ -867,14 +869,14 @@ async function boot() {
     interact.flash(`${t('flash.lights.prefix')}${t(moodKey)}`);
   }, 2.4);
   interact.add(props.counterPendants.hit, t('prompt.pendants'), () => {
-    const on = props.counterPendants.toggle();
+    const on = roomState.advance('pendants') === true;
     interact.flash(on ? t('flash.pendants.on') : t('flash.pendants.off'));
   }, 3.0);
   interact.add(props.holo.base, t('prompt.holo'), () => {
-    interact.flash(`${t('flash.holo.prefix')}${props.holo.cycle()}`);
+    interact.flash(`${t('flash.holo.prefix')}${String(roomState.advance('holo'))}`);
   }, 2.6);
   interact.add(props.curtain.panel, t('prompt.curtain'), () => {
-    const closing = props.curtain.toggle();
+    const closing = roomState.advance('curtain') === true;
     interact.flash(closing ? t('flash.curtain.closing') : t('flash.curtain.opening'));
   }, 2.4);
   // open an OS app in place (no desk camera tween)
