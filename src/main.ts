@@ -374,13 +374,14 @@ async function boot() {
     addInteract: (hit, prompt, onUse, range) => interact.add(hit, prompt, onUse, range),
     registerDevice,
     advance: (id) => roomState.advance(id),
+    get: (id) => roomState.get(id),
     worldGroups,
   });
   const lanternFx = {
     flash: (msg: string) => interact.flash(msg),
     blip: (freq: number) => ambience.blip(freq),
   };
-  void entities.mountAsync(barLanternEntity(lanternFx), 'lantern');
+  void entities.mountAsync(barLanternEntity(lanternFx), 'barLantern');
   void entities.mountAsync(deskLanternEntity(lanternFx), 'deskLantern');
 
   // Mount touch controls AFTER interact exists. Only adds listeners +
@@ -1332,7 +1333,12 @@ async function boot() {
       reader,
       castToTV,
       stopCast,
-      tv: props.tv,
+      // channel changes go through RoomState (a raw props.tv handle let the
+      // console desync the #room= share token); casting is not device state
+      tv: {
+        setChannel: (name: string) => roomState.set('tv', name),
+        isCasting: () => props.tv.isCasting(),
+      },
       selfTest: () => os.selfTest(),
       setWeather,
       getWeather: () => weatherLevel,

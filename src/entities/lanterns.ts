@@ -23,7 +23,8 @@ export async function barLanternEntity(fx: LanternFx): Promise<Entity> {
     id: 'barLantern',
     root: l.group,
     device: {
-      value: 'off', states: ['off', 'bright'],
+      // states come from the builder, so store and lantern can't disagree
+      value: l.levels[0], states: l.levels,
       apply: (v) => l.set(v as LanternLevelLabel),
     },
     interact: {
@@ -49,7 +50,7 @@ export async function deskLanternEntity(fx: LanternFx): Promise<Entity> {
     id: 'deskLantern',
     root: l.group,
     device: {
-      value: 'off', states: ['off', 'dim', 'bright'],
+      value: l.levels[0], states: l.levels,
       apply: (v) => l.set(v as LanternLevelLabel),
     },
     interact: { hit: l.hit, range: 2.4, prompt: () => t('prompt.deskLantern') },

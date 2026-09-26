@@ -30,7 +30,8 @@ export interface Entity {
     /** re-evaluated each time the target is acquired, so it can track state */
     prompt: () => string;
     range?: number;
-    /** override the default action (use(id)); needed for device-less entities */
+    /** action for a device-LESS entity. Not allowed together with `device`:
+     *  a device entity's E-press is always use(id), so it can't bypass the store */
     onUse?: () => void;
   };
   onUsed?: (value: StateValue, source: UseSource) => void;
@@ -42,6 +43,7 @@ export interface EntityHostDeps {
   addInteract: (hit: THREE.Object3D, prompt: () => string, onUse: () => void, range?: number) => void;
   registerDevice: (def: DeviceDef) => void;
   advance: (id: string) => StateValue | undefined;
+  get: (id: string) => StateValue | undefined;
   /** shared list the placement audit / floor plan scan; mounted roots are appended */
   worldGroups?: THREE.Object3D[];
 }
@@ -65,21 +67,28 @@ export function createEntityHost(deps: EntityHostDeps): EntityHost {
   const use = (id: string, source: UseSource = 'api'): StateValue | undefined => {
     const e = entities.get(id);
     if (!e || !e.device) return undefined;
+    const before = deps.get(id);
     const v = deps.advance(id);
-    if (v !== undefined) e.onUsed?.(v, source);
+    if (v !== undefined && v !== before) e.onUsed?.(v, source);
     return v;
   };
 
   const mount = (e: Entity): void => {
-    if (entities.has(e.id)) throw new Error(`EntityHost: duplicate entity id "${e.id}"`);
-    if (e.interact && !e.device && !e.interact.onUse) {
-      throw new Error(`EntityHost: "${e.id}" is interactive but has neither a device nor onUse`);
+    // validate everything before any side effect, so a rejected entity leaves
+    // no half-mounted trace (in the scene, audit, or host)
+    const fail = (why: string): never => { throw new Error(`EntityHost: "${e.id}" ${why}`); };
+    if (entities.has(e.id)) fail('duplicate entity id');
+    if (e.device && e.interact?.onUse) fail('has both a device and interact.onUse — device changes must go through use()');
+    if (e.interact && !e.interact.onUse && !(e.device?.states && e.device.states.length > 0)) {
+      fail('is interactive but has neither an enumerated device (states) nor onUse');
     }
+    // registerDevice is the one step that can still reject (id already taken by
+    // a main.ts device, value not in states) — do it first, then commit
+    if (e.device) deps.registerDevice({ ...e.device, id: e.id });
     entities.set(e.id, e);
     deps.scene.add(e.root);
     rootList.push(e.root);
     deps.worldGroups?.push(e.root);
-    if (e.device) deps.registerDevice({ ...e.device, id: e.id });
     if (e.interact) {
       const act = e.interact.onUse ?? (() => { use(e.id, 'interact'); });
       deps.addInteract(e.interact.hit, e.interact.prompt, act, e.interact.range);

@@ -20,6 +20,8 @@ export interface Lantern {
   toggle: () => boolean;
   isOn: () => boolean;
   level: () => LanternLevelLabel;
+  /** the levels this lantern cycles through — the only valid set() inputs */
+  levels: readonly LanternLevelLabel[];
   update: (dt: number) => void;
 }
 export type BarLantern = Lantern;   // back-compat alias
@@ -171,6 +173,7 @@ export async function buildLantern(opts: LanternOpts): Promise<Lantern> {
     group, hit, cycle, set, toggle,
     isOn: () => order[idx] !== 'off',
     level: () => order[idx],
+    levels: order,
     update,
   };
 }
