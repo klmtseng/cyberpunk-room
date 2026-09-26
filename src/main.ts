@@ -20,7 +20,8 @@ import { Ambience, speakerGain } from './world/audio';
 import { HoloArcade } from './world/arcade';
 import { ROOM_BOUNDS } from './world/room';
 import { buildProps } from './world/props';
-import { buildBarLantern, buildDeskLantern, type Lantern } from './world/lantern';
+import { createEntityHost } from './world/entity';
+import { barLanternEntity, deskLanternEntity } from './entities/lanterns';
 import { loadLoungeSofas } from './world/lounge_sofas';
 import { buildFlipMosaic, type FlipMosaic } from './world/flip_mosaic';
 import { CyberOS } from './pc/os';
@@ -194,8 +195,10 @@ async function boot() {
   // checks without a renderer.
 
   /** Returns the raw issue list — used by window.neon.audit (dev hook). */
+  // room + props, plus every Entity root the host mounts later (see createEntityHost)
+  const worldGroups: THREE.Object3D[] = [room.group, props.group];
   const runPlacementAudit = (): AuditIssue[] =>
-    _runPlacementAudit([room.group, props.group]).issues;
+    _runPlacementAudit(worldGroups).issues;
 
   /** Format the audit issues for CyberOS terminal display (i18n strings). */
   const formatAuditReport = (): string => {
@@ -220,7 +223,7 @@ async function boot() {
   const planCanvas = document.getElementById('floorplan') as HTMLCanvasElement;
   const floorPlan = new FloorPlan({
     canvas: planCanvas,
-    worldGroups: [room.group, props.group],
+    worldGroups,
     width: ROOM_BOUNDS.w,
     depth: ROOM_BOUNDS.d,
   });
@@ -232,10 +235,6 @@ async function boot() {
     }
   });
 
-  // Turkish brass+mosaic-glass lantern on the bar/island — Blender-built GLB,
-  // E to toggle, stained-glass glow when lit. Loaded async; if the GLB or
-  // mosaic texture fails the rest of the room boots anyway.
-  let lantern: Lantern | null = null;
   // Lounge layout — user chose to keep the Polyhaven Victorian black-leather
   // set; the custom Blender L-sectional is loaded but NOT added to the scene
   // (kept for easy revert if user changes their mind). Two Sofa_02 instances
@@ -271,42 +270,6 @@ async function boot() {
       ctx.scene.add(ottoman);
     }
   }).catch((e) => console.warn('[lounge sofas] load failed', e));
-
-  buildBarLantern(new THREE.Vector3(-1.72, 0.952, -4.32), () => {
-    ambience.blip(820); ambience.blip(640);
-  }).then((l) => {
-    lantern = l;
-    ctx.scene.add(l.group);
-    interact.add(l.hit, l.isOn() ? t('prompt.barLantern.on') : t('prompt.barLantern.off'), () => {
-      const on = l.toggle();
-      interact.flash(on ? t('flash.barLantern.on') : t('flash.barLantern.off'));
-      // update prompt label after toggle
-      const entry = (interact as any).targets?.find?.((x: any) => x.object === l.hit);
-      if (entry) entry.prompt = on ? t('prompt.barLantern.on') : t('prompt.barLantern.off');
-    }, 2.4);
-  }).catch((e) => console.warn('[lantern] load failed', e));
-
-  // Second Turkish lamp on the netrunner desk — bigger, more ornate piece
-  // (IMG_5728-31). Texture is the user's actual photos stitched into an
-  // equirect panorama (tools/lantern/extract_desk_mosaic.py), not procedural.
-  // 3-state brightness cycle: off → dim → bright → off.
-  // Desk top is at y=0.795; place the lamp at the right-front corner.
-  let deskLantern: Lantern | null = null;
-  buildDeskLantern(new THREE.Vector3(5.85, 0.80, 2.95), () => {
-    ambience.blip(880); ambience.blip(660);
-  }).then((l) => {
-    deskLantern = l;
-    ctx.scene.add(l.group);
-    const promptFor = (s: string): string =>
-      s === 'off' ? t('prompt.deskLantern.off') : s === 'dim' ? t('prompt.deskLantern.dim') : t('prompt.deskLantern.bright');
-    interact.add(l.hit, t('prompt.deskLantern'), () => {
-      const newLevel = l.cycle();
-      const label = newLevel === 'off' ? t('flash.deskLantern.off')
-        : newLevel === 'dim' ? t('flash.deskLantern.dim')
-        : t('flash.deskLantern.bright');
-      interact.flash(`${t('flash.deskLantern.prefix')} ${label},${t('flash.deskLantern.next')}${promptFor(newLevel)}`);
-    }, 2.4);
-  }).catch((e) => console.warn('[deskLantern] load failed', e));
 
   // Flip-tile mosaic on the kitchen backsplash slot (replaces the static
   // purple grid). 28×5 tiles wave-flip to reveal Met Open Access art / 夜貓
@@ -400,6 +363,25 @@ async function boot() {
     id: 'holo', value: props.holo.names[0], states: props.holo.names,
     apply: (v) => props.holo.set(v as string),
   });
+
+  // ---------- entities: self-describing interactive objects ----------
+  // New interactive objects go here as an Entity (src/world/entity.ts; the
+  // lanterns in src/entities/lanterns.ts are the reference). The host adds
+  // them to the scene, RoomState (#room= sharing), E-interaction, the
+  // placement audit / floor plan, and the frame loop.
+  const entities = createEntityHost({
+    scene: ctx.scene,
+    addInteract: (hit, prompt, onUse, range) => interact.add(hit, prompt, onUse, range),
+    registerDevice,
+    advance: (id) => roomState.advance(id),
+    worldGroups,
+  });
+  const lanternFx = {
+    flash: (msg: string) => interact.flash(msg),
+    blip: (freq: number) => ambience.blip(freq),
+  };
+  void entities.mountAsync(barLanternEntity(lanternFx), 'lantern');
+  void entities.mountAsync(deskLanternEntity(lanternFx), 'deskLantern');
 
   // Mount touch controls AFTER interact exists. Only adds listeners +
   // touches DOM when IS_TOUCH is true; no-op on desktop (the joystick
@@ -637,8 +619,11 @@ async function boot() {
     cycleNeon: () => String(roomState.advance('neon')),
     toggleCurtain: () => roomState.advance('curtain') === true,
     cycleHolo: () => String(roomState.advance('holo')),
-    toggleLantern: () => lantern?.toggle() ?? false,
-    cycleDeskLantern: () => deskLantern?.cycle() ?? t('rpc.not.loaded'),
+    toggleLantern: () => entities.use('barLantern') === 'bright',
+    cycleDeskLantern: () => {
+      const v = entities.use('deskLantern');
+      return v === undefined ? t('rpc.not.loaded') : String(v);
+    },
     cycleMosaic: () => mosaic?.reveal() ?? t('rpc.not.loaded'),
     cycleHoloTint: () => props.tv.cycleHoloTint(),
     toggleCounterPendants: () => roomState.advance('pendants') === true,
@@ -1548,8 +1533,7 @@ async function boot() {
       room.windowRain.setRain(rainValue);
       room.windowRain.setCurtain(props.curtain.amount());
     }
-    if (lantern) lantern.update(dt);
-    if (deskLantern) deskLantern.update(dt);
+    entities.update(dt, t);
     if (mosaic) mosaic.update(t, dt);
     // closed curtain muffles the rain (about half as loud through the fabric)
     ambience.update(ctx.camera.position, ROOM_BOUNDS.d / 2,

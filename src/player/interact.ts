@@ -2,7 +2,8 @@ import * as THREE from 'three';
 
 export interface Interactable {
   object: THREE.Object3D;
-  prompt: string;
+  /** a function is re-evaluated whenever the target is acquired (stateful labels) */
+  prompt: string | (() => string);
   maxDist: number;
   onUse: () => void;
 }
@@ -30,7 +31,7 @@ export class InteractSystem {
     if (this.enabled && this.current) this.current.onUse();
   }
 
-  add(object: THREE.Object3D, prompt: string, onUse: () => void, maxDist = 2.6): void {
+  add(object: THREE.Object3D, prompt: string | (() => string), onUse: () => void, maxDist = 2.6): void {
     this.targets.push({ object, prompt, maxDist, onUse });
   }
 
@@ -65,7 +66,7 @@ export class InteractSystem {
     if (t === this.current) return;
     this.current = t;
     if (t) {
-      this.toastEl.textContent = `[E] ${t.prompt}`;
+      this.toastEl.textContent = `[E] ${typeof t.prompt === 'function' ? t.prompt() : t.prompt}`;
       this.toastEl.classList.add('on');
     } else {
       this.toastEl.classList.remove('on');
