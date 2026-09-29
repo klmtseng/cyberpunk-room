@@ -34,9 +34,16 @@ export interface HardwareInfo {
   cores: number;
 }
 
+// Shadows are OFF in every preset (A-stage perf, 2026-09). Nothing in the
+// scene sets castShadow (room, props, city: 0 casters), so the moon's shadow
+// map was rendered empty every frame (up to 4096² on Ultra) and every lit
+// fragment still paid a PCFSoft lookup that always returned "unshadowed".
+// Turning it off is pixel-equivalent. When real casters are added, re-enable
+// here per preset (the lighting.ts / renderer.ts code paths are unchanged);
+// previous values were ultra 4096, high 1024, medium 512, low off.
 const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
   ultra: {
-    rainCount: 30000, shadowMapSize: 4096, enableShadows: true,
+    rainCount: 30000, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: true,
     enableSSR: true, enablePlanarReflection: true, pixelRatio: 1.5,
     buildingCount: 900, vehicleCount: 100,
@@ -45,7 +52,7 @@ const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
     enableDOF: true,
   },
   high: {
-    rainCount: 10000, shadowMapSize: 1024, enableShadows: true,
+    rainCount: 10000, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: true,
     enableSSR: false, enablePlanarReflection: true, pixelRatio: 1.0,
     buildingCount: 650, vehicleCount: 75,
@@ -54,7 +61,7 @@ const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
     enableDOF: true,
   },
   medium: {
-    rainCount: 5000, shadowMapSize: 512, enableShadows: true,
+    rainCount: 5000, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: false,
     enableSSR: false, enablePlanarReflection: true, pixelRatio: 1.0,
     buildingCount: 420, vehicleCount: 55,
