@@ -1,0 +1,118 @@
+{
+  "label": "lcd_before",
+  "commit": "458690f034d2ff604a00d4ce511fa023a0c7b4e2",
+  "src_dirty": false,
+  "preset": "high",
+  "viewport": [
+    1280,
+    720
+  ],
+  "negative_control": null,
+  "weather": "off",
+  "views": {
+    "window_city": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "virtual_time_ms_at_capture": 3549.99999999999,
+      "renderer_info": {
+        "draw_calls": 358,
+        "triangles": 77794,
+        "points": 0,
+        "lines": 24,
+        "programs": 87,
+        "textures": 268,
+        "geometries": 638,
+        "reflector_present": true,
+        "reflector_draw_calls": 51,
+        "reflector_triangles": 26224,
+        "tex_uploads_this_frame": 3,
+        "city_lit_meshes": 19,
+        "city_lit_instances": 25,
+        "city_unlit_instances": 2483,
+        "shadow_map_enabled": false,
+        "shadow_casting_lights": 0,
+        "cast_shadow_meshes": 0,
+        "receive_shadow_meshes": 0,
+        "point_lights": 25
+      },
+      "tex_uploads_per_sec_virtual": 284,
+      "cpu_frame_ms_median": 53.0,
+      "cpu_frame_ms_p90": 69,
+      "cpu_plus_sync_ms_median": 119.0,
+      "cpu_plus_sync_ms_p90": 134,
+      "timing_frames": 90,
+      "gpu_timer": {
+        "available": false,
+        "reason": "EXT_disjoint_timer_query_webgl2 not exposed"
+      },
+      "screenshot": "docs/perf/lcd_before/window_city.png"
+    },
+    "interior": {
+      "pose": {
+        "pos": [
+          1.5,
+          1.7,
+          3.5
+        ],
+        "yaw": 0.35,
+        "pitch": -0.12
+      },
+      "virtual_time_ms_at_capture": 7100.00000000004,
+      "renderer_info": {
+        "draw_calls": 1181,
+        "triangles": 104788,
+        "points": 0,
+        "lines": 0,
+        "programs": 91,
+        "textures": 277,
+        "geometries": 1052,
+        "reflector_present": true,
+        "reflector_draw_calls": null,
+        "reflector_triangles": null,
+        "tex_uploads_this_frame": 0,
+        "city_lit_meshes": 19,
+        "city_lit_instances": 25,
+        "city_unlit_instances": 2484,
+        "shadow_map_enabled": false,
+        "shadow_casting_lights": 0,
+        "cast_shadow_meshes": 0,
+        "receive_shadow_meshes": 0,
+        "point_lights": 25
+      },
+      "tex_uploads_per_sec_virtual": 10,
+      "cpu_frame_ms_median": 55.0,
+      "cpu_frame_ms_p90": 68,
+      "cpu_plus_sync_ms_median": 120.5,
+      "cpu_plus_sync_ms_p90": 133,
+      "timing_frames": 90,
+      "gpu_timer": {
+        "available": false,
+        "reason": "EXT_disjoint_timer_query_webgl2 not exposed"
+      },
+      "screenshot": "docs/perf/lcd_before/interior.png"
+    }
+  },
+  "gl": {
+    "renderer": "Intel(R) HD Graphics, or similar",
+    "vendor": "Intel",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:146.0) Gecko/20100101 Firefox/146.0"
+  },
+  "console_tail": [
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://get.geojs.io/v1/ip/geo.json. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "warning: [mirror] real weather unavailable Error",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://ipwho.is/. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=van%20gogh. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=turner. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=turner. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=degas. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=monet. (Reason: CORS request did not succeed). Status code: (null).\"]",
+    "error: [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=vermeer. (Reason: CORS request did not succeed). Status code: (null).\"]"
+  ]
+}
