@@ -162,10 +162,9 @@ export function buildCity(ctx: EngineCtx): CityRig {
   const winTexA = aniso(makeWindowTexture(0x5af2ff));
   const winTexB = aniso(makeWindowTexture(0xff2bdb));
   const winTexC = aniso(makeWindowTexture(0xffc46b));
-  const towerMats = [winTexA, winTexB, winTexC].map((tex) => new THREE.MeshStandardMaterial({
-    color: 0x0a0d16, roughness: 0.7, metalness: 0.3,
-    emissiveMap: tex, emissive: 0xffffff, emissiveIntensity: 0.72,
-  }));
+  // A-stage perf: towers are unlit (map × intensity) instead of lit Standard —
+  // see makeUnlitTowerMaterial for why the look is unchanged.
+  const towerMats = [winTexA, winTexB, winTexC].map((tex) => makeUnlitTowerMaterial(tex, 0.72));
   const per = Math.ceil(towerCount / towerMats.length);
   const m4 = new THREE.Matrix4();
   const rng = mulberry32(20770612);
@@ -1824,6 +1823,27 @@ function makeStreetTexture(
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
+}
+
+/**
+ * A-stage perf: unlit tower material. The former MeshStandardMaterial took its
+ * look almost entirely from emissiveMap × emissiveIntensity — its albedo
+ * (0x0a0d16) reflects well under 1% of the ambient/hemi/moon/IBL light that
+ * reaches the towers — yet every tower fragment paid the full light loop
+ * (20+ point lights + shadowed moon + IBL). An unlit map × scalar gives the
+ * same emitted colour without any lighting. The `emissiveIntensity` accessor
+ * keeps the M4 flicker / brownout code (which writes that field) unchanged.
+ */
+type UnlitTowerMaterial = THREE.MeshBasicMaterial & { emissiveIntensity: number };
+function makeUnlitTowerMaterial(tex: THREE.Texture, intensity: number): UnlitTowerMaterial {
+  const m = new THREE.MeshBasicMaterial({ map: tex, color: 0xffffff }) as UnlitTowerMaterial;
+  Object.defineProperty(m, 'emissiveIntensity', {
+    get: () => m.color.r,
+    set: (v: number) => { m.color.setScalar(v); },
+    enumerable: true,
+  });
+  m.emissiveIntensity = intensity;
+  return m;
 }
 
 function makeWindowTexture(accent: number): THREE.CanvasTexture {
