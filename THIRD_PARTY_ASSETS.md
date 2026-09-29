@@ -118,6 +118,12 @@ YouTube progressive streams. **Dev-only**: these endpoints are not
 deployed to Vercel (see project memory). Any production deploy must
 direct users to a YouTube-compliant embed if YouTube content is needed.
 
+## Third-party code (MIT)
+
+| Code (in repo) | Source | Copied | Licence |
+|---|---|---|---|
+| `src/world/vendor/clearwater/{gpu-pass,fft-surface,caustics-baker,shallow-water-shading}.js` (FFT water surface, refracted-grid caustics, water-optics GLSL — drives the window LCD's shallow-water content) | three.js port kept in the owner's `threejs-water-kit/src/clearwater/` of <https://github.com/Aureliengmz/clearwater> @ `4bc826134321043a25df3c2b6fed16fb7b9241e8` | 2026-09-30 | MIT — Copyright (c) 2026 Lumaris; full text `src/world/vendor/clearwater/LICENSE`. JS unmodified below a two-line provenance header; `.d.ts` files are this project's own declarations |
+
 ## Internal assets (created in this project — copyright belongs to project owner)
 
 These are listed for completeness but are not third-party.
