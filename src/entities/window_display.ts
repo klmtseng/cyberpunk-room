@@ -14,7 +14,7 @@
 import * as THREE from 'three';
 import type { Entity } from '../world/entity';
 import { createWindowDisplay, WINDOW_DISPLAY_MODES, type WindowDisplayMode, type WindowDisplayStats } from '../world/window_display';
-import { createWaterContent, type LcdContent } from '../world/lcd_water_sim';
+import type { LcdContent } from '../world/lcd_water_sim';
 import { t } from '../lib/i18n';
 
 export interface WindowDisplayFx {
@@ -30,7 +30,7 @@ export interface WindowDisplayDeps {
   windowPlane: THREE.Mesh;
   fx: WindowDisplayFx;
   /** tests inject a counting fake; the app uses the clearwater shallows */
-  makeContent?: (mode: Exclude<WindowDisplayMode, 'off'>) => LcdContent;
+  makeContent?: (mode: Exclude<WindowDisplayMode, 'off'>) => LcdContent | Promise<LcdContent>;
 }
 
 export function windowDisplayEntity(d: WindowDisplayDeps): { entity: Entity; stats: () => WindowDisplayStats } {
@@ -45,7 +45,10 @@ export function windowDisplayEntity(d: WindowDisplayDeps): { entity: Entity; sta
     center,
     width: geo.parameters.width,
     height: geo.parameters.height,
-    makeContent: d.makeContent ?? (() => createWaterContent(d.renderer)),
+    // dynamic import: the water module (and the vendored clearwater code, which builds a
+    // three.js camera at import time and so draws from Math.random) loads on first use only
+    makeContent: d.makeContent
+      ?? (() => import('../world/lcd_water_sim').then((m) => m.createWaterContent(d.renderer))),
   });
 
   // wall switch: right wall (inner face x = 5.875), 45 cm in from the window, hand height

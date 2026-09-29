@@ -11,6 +11,8 @@
 //     content is disposed and the panel removed; 5 more seconds → counters frozen
 //  4. a #room= snapshot carrying 'water' restores on mount → built on first frame
 //  5. terminal-style roomState.set('windowDisplay','off') behaves like the switch
+//  6. async content (the app's dynamic import): nothing on screen until it resolves;
+//     switched off while still loading → the late content is disposed, never shown
 import * as THREE from 'three';
 import { RoomState, type DeviceDef, type StateValue } from '../state/room_state.ts';
 import { createEntityHost } from './entity.ts';
@@ -22,18 +24,19 @@ function ok(cond: boolean, msg: string) {
   if (cond) { pass++; console.log('  ✓', msg); } else { fail++; console.error('  ✗ FAIL:', msg); }
 }
 
-function rig(pending: Record<string, StateValue> | null = null) {
+function rig(pending: Record<string, StateValue> | null = null, asyncContent = false) {
   const rs = new RoomState();
   const scene = new THREE.Scene();
   const uses: Array<() => void> = [];
   const counts = { created: 0, renders: 0, disposed: 0 };
-  const makeContent = (): LcdContent => {
+  const fake = (): LcdContent => ({
+    texture: new THREE.Texture(),
+    render: () => { counts.renders++; },
+    dispose: () => { counts.disposed++; },
+  });
+  const makeContent = (): LcdContent | Promise<LcdContent> => {
     counts.created++;
-    return {
-      texture: new THREE.Texture(),
-      render: () => { counts.renders++; },
-      dispose: () => { counts.disposed++; },
-    };
+    return asyncContent ? Promise.resolve().then(fake) : fake();
   };
   const host = createEntityHost({
     scene,
@@ -99,6 +102,31 @@ console.log('window_display: #room= restore + terminal set');
   r.rs.set('windowDisplay', 'off');
   r.frames(200);
   ok(r.panel() === undefined && r.counts.renders === 1, "terminal set('off'): torn down, no further renders");
+}
+
+console.log('window_display: async content (dynamic import path)');
+{
+  const tick = () => new Promise((res) => setTimeout(res, 0));
+  const r = rig(null, true);
+  r.frames(120);
+  ok(r.counts.created === 0, 'async: off → factory never called');
+  r.rs.set('windowDisplay', 'water');
+  r.frames(1);
+  ok(r.counts.created === 1 && r.panel() === undefined, 'async: loading → factory called once, no panel yet');
+  r.frames(5);
+  ok(r.counts.created === 1, 'async: no duplicate factory calls while pending');
+  await tick();
+  r.frames(1);
+  ok(r.panel() !== undefined && r.counts.renders === 1, 'async: resolved → panel + first content frame');
+
+  const q = rig(null, true);
+  q.rs.set('windowDisplay', 'water');
+  q.frames(1);
+  q.rs.set('windowDisplay', 'off');
+  await tick();
+  q.frames(60);
+  ok(q.panel() === undefined && q.counts.disposed === 1 && q.counts.renders === 0,
+    `async: switched off while loading → late content disposed, never rendered (disposed=${q.counts.disposed})`);
 }
 
 console.log(`window_display: ${pass} passed, ${fail} failed`);

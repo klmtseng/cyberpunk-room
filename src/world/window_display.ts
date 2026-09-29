@@ -38,8 +38,10 @@ export interface WindowDisplayOptions {
   center: THREE.Vector3;
   width: number;
   height: number;
-  /** content factory — lcd_water_sim.createWaterContent in the app, a counting fake in tests */
-  makeContent: (mode: Exclude<WindowDisplayMode, 'off'>) => LcdContent;
+  /** content factory — a dynamic import of lcd_water_sim in the app (so the water code,
+   *  and its import-time side effects, only load once the display is first switched on),
+   *  a counting fake in tests. May return the content or a promise of it. */
+  makeContent: (mode: Exclude<WindowDisplayMode, 'off'>) => LcdContent | Promise<LcdContent>;
   /** content frame rate cap (Hz). Default 30. */
   contentFps?: number;
   /** physical pixel pitch of the panel (m). Default 7 mm. */
@@ -136,6 +138,8 @@ export function createWindowDisplay(o: WindowDisplayOptions): WindowDisplay {
   let fade = 0;
   let acc = Infinity;       // render the first content frame immediately
   const st = { contentCreated: 0, contentRenders: 0 };
+  let pending = false;      // async content still loading
+  let failed = false;       // content factory threw/rejected: stay dark, don't retry every frame
 
   const buildPanel = (tex: THREE.Texture) => {
     const mat = new THREE.ShaderMaterial({
@@ -178,13 +182,29 @@ export function createWindowDisplay(o: WindowDisplayOptions): WindowDisplay {
     if (content) { content.dispose(); content = null; }
   };
 
-  const ensureBuilt = (mode: WindowDisplayMode) => {
+  const adopt = (c: LcdContent) => { content = c; acc = Infinity; };
+  /** true once content + panel exist; false while the content is still loading */
+  const ensureBuilt = (mode: WindowDisplayMode): boolean => {
     if (!content) {
-      content = o.makeContent(mode === 'off' ? 'water' : mode);
+      if (pending || failed) return false;
+      const made = o.makeContent(mode === 'off' ? 'water' : mode);
       st.contentCreated++;
-      acc = Infinity;
+      if (made instanceof Promise) {
+        pending = true;
+        made.then((c) => {
+          pending = false;
+          // switched off before it finished loading and nothing is on screen: drop it
+          if (current === 'off' && !panel) c.dispose(); else adopt(c);
+        }, (err) => {
+          pending = false; failed = true;
+          console.warn('[windowDisplay] content failed to load', err);
+        });
+        return false;
+      }
+      adopt(made);
     }
-    if (!panel) panel = buildPanel(content.texture);
+    if (!panel) panel = buildPanel(content!.texture);
+    return true;
   };
 
   return {
@@ -198,7 +218,7 @@ export function createWindowDisplay(o: WindowDisplayOptions): WindowDisplay {
       // THE off contract: display off and fully torn down → no simulation, no
       // render target, no mesh. Everything below this line costs GPU time.
       if (current === 'off' && !panel) return;
-      ensureBuilt(current);
+      if (!ensureBuilt(current)) return;
       const target = current === 'off' ? 0 : 1;
       if (fade < target) fade = Math.min(1, fade + dt / FADE_IN_S);
       else if (fade > target) fade = Math.max(0, fade - dt / FADE_OUT_S);
