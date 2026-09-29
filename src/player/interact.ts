@@ -1,12 +1,8 @@
 import * as THREE from 'three';
+import { pickTarget } from './interact_pick';
 
-export interface Interactable {
-  object: THREE.Object3D;
-  /** a function is re-evaluated whenever the target is acquired (stateful labels) */
-  prompt: string | (() => string);
-  maxDist: number;
-  onUse: () => void;
-}
+export type { Interactable } from './interact_pick';
+import type { Interactable } from './interact_pick';
 
 // Center-screen raycast interaction: look at a registered object within range
 // → toast prompt → E to trigger. Gated off while the OS overlay is open.
@@ -53,13 +49,7 @@ export class InteractSystem {
     this.ray.far = 4;
     const objects = this.targets.map((t) => t.object);
     const hits = this.ray.intersectObjects(objects, false);
-    let next: Interactable | null = null;
-    if (hits.length > 0) {
-      const hit = hits[0];
-      const t = this.targets.find((x) => x.object === hit.object);
-      if (t && hit.distance <= t.maxDist) next = t;
-    }
-    this.setCurrent(next);
+    this.setCurrent(pickTarget(hits, this.targets));
   }
 
   private setCurrent(t: Interactable | null): void {
