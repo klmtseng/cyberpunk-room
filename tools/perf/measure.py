@@ -17,6 +17,7 @@ tools/perf/measure.py — Neon Loft 窗景效能量測(A 階段基線工具)
     另外攔截所有非本機網路請求(天氣 API 等)與 /__beacon 等 dev 端點,
     讓外部狀態不影響畫面,也不會吃掉其他 session 放在 /tmp 的 neon-cam / shot 請求。
   * 固定 ?preset=high、viewport 1280x720、天氣 off(雨線會稀釋城市差異,讓閘門不靈敏)。
+    `--weather heavy|light|snow` 可改量降水成本(預設仍是 off,既有量測行為不變)。
   * 每個視角:以包住 composer.render 的方式每幀強制套用固定鏡頭姿勢,然後量
       - renderer.info(draw calls / triangles / points / lines / programs / textures / geometries)
         (autoReset 關閉,整幀含 Reflector 與後處理 pass 累計)
@@ -251,6 +252,9 @@ def main():
     ap.add_argument('--negative', choices=['hide_city', 'dim_fixtures'],
                     help='negative control for the diff gate: hide_city = City group invisible; '
                          'dim_fixtures = every PointLight at 50%% intensity')
+    ap.add_argument('--weather', choices=['off', 'light', 'heavy', 'snow'], default='off',
+                    help='weather state during measurement (default off = A-stage baseline '
+                         'behaviour; use heavy/snow to measure precipitation cost)')
     args = ap.parse_args()
 
     out_dir = Path(args.out) / args.label
@@ -290,7 +294,7 @@ def run(args, out_dir):
     dirty = bool(subprocess.run(['git', 'status', '--porcelain', '--', 'src'], cwd=ROOT,
                                 capture_output=True, text=True).stdout.strip())
     result = {'label': args.label, 'commit': commit, 'src_dirty': dirty, 'preset': args.preset,
-              'viewport': [1280, 720], 'negative_control': args.negative, 'views': {}}
+              'viewport': [1280, 720], 'negative_control': args.negative, 'weather': args.weather, 'views': {}}
     with sync_playwright() as p:
         browser = p.firefox.launch(headless=True)
         try:
@@ -323,7 +327,7 @@ def run(args, out_dir):
                     raise SystemExit('boot timeout; console tail:\n' + '\n'.join(console[-20:]))
                 time.sleep(0.1)
             log(f'neon hook ready after {time.time() - t0:.1f}s')
-            page.evaluate("() => window.neon.setWeather('off')")
+            page.evaluate(f"() => window.neon.setWeather('{args.weather}')")
             # let async image/texture loads settle: wait network idle, stepping dt=0 frames
             quiet = 0
             last = None
