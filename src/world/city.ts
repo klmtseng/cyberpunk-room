@@ -141,9 +141,12 @@ export function buildCity(ctx: EngineCtx): CityRig {
   if (ctx.settings.enableWetCity && ctx.settings.preset !== 'low') {
     const isUltra = ctx.settings.preset === 'ultra';
     const refGeo = new THREE.PlaneGeometry(isUltra ? 120 : 60, isUltra ? 48 : 24);
+    // A-stage perf: half the former render-target size (was 512×256 ultra /
+    // 256×128 med-high) — the patch is a small, steeply foreshortened strip
+    // on screen, so the mirror image never needed that many texels.
     const reflector = new Reflector(refGeo, {
-      textureWidth: isUltra ? 512 : 256,
-      textureHeight: isUltra ? 256 : 128,
+      textureWidth: isUltra ? 256 : 128,
+      textureHeight: isUltra ? 128 : 64,
       color: 0x223044,
       clipBias: 0.01,
     });
@@ -152,6 +155,28 @@ export function buildCity(ctx: EngineCtx): CityRig {
     // the player's view of the main avenue (z=120..150 from window)
     reflector.position.set(0, GROUND_Y + 0.05, 130);
     reflector.name = 'WetRoadReflector';
+    // A-stage perf: the mirror camera only sees the glow layer (city
+    // emitters: towers' lit windows, signs, LED façades, holos, traffic
+    // lights, sky) — see tagCityGlow().
+    reflector.camera.layers.set(CITY_GLOW_LAYER);
+    // A-stage perf: render the mirror at most once per renderer.render().
+    // The room's transmission glass makes three run a transmission pre-pass
+    // over all opaque objects, which fired Reflector.onBeforeRender a second
+    // time with the same camera and re-drew the whole mirrored city. The
+    // texture from the first call is identical, so the repeat is skipped.
+    // (The reflector's own inner render bumps info.render.frame, hence the
+    // comparison against the value recorded *after* the mirror render.)
+    const mirrorRender = reflector.onBeforeRender;
+    let mirroredAtFrame = -1;
+    let retagCountdown = 0;
+    reflector.onBeforeRender = function (renderer, scene, camera, geometry, material, grp) {
+      if (renderer.info.render.frame === mirroredAtFrame) return;
+      // late-added city meshes (async photo/video/holo builds) pick up the
+      // glow layer within ~2 s; the traversal is a few hundred objects
+      if (retagCountdown-- <= 0) { tagCityGlow(group); retagCountdown = 120; }
+      mirrorRender.call(this, renderer, scene, camera, geometry, material, grp);
+      mirroredAtFrame = renderer.info.render.frame;
+    };
     group.add(reflector);
   }
 
@@ -1834,6 +1859,34 @@ function makeStreetTexture(
  * same emitted colour without any lighting. The `emissiveIntensity` accessor
  * keeps the M4 flicker / brownout code (which writes that field) unchanged.
  */
+/** Layer seen by the wet-road Reflector's mirror camera (A-stage perf). */
+export const CITY_GLOW_LAYER = 5;
+
+/**
+ * Opt every self-emitting city object into CITY_GLOW_LAYER (layer 0 stays
+ * enabled, so the main camera is unaffected). "Self-emitting" = an unlit
+ * material (Basic / Shader / Sprite / Line / Points — in the city these are
+ * all neon, windows, traffic light streaks, sky) or a lit material that
+ * carries an emissive map or a non-black emissive. Lit, non-emissive meshes
+ * (e.g. the elevated rail's textured beams) contribute nothing visible to
+ * a mirror of a dark night street and are left out.
+ */
+function tagCityGlow(root: THREE.Object3D): void {
+  root.traverse((o) => {
+    const m = (o as THREE.Mesh).material as THREE.Material | THREE.Material[] | undefined;
+    if (!m) return;
+    const mats = Array.isArray(m) ? m : [m];
+    const glow = mats.some((mat) => {
+      const lit = mat as THREE.MeshStandardMaterial;
+      if (!(lit.isMeshStandardMaterial || (mat as THREE.MeshLambertMaterial).isMeshLambertMaterial
+        || (mat as THREE.MeshPhongMaterial).isMeshPhongMaterial)) return true;
+      return !!lit.emissiveMap || (lit.emissive && lit.emissiveIntensity > 0
+        && (lit.emissive.r + lit.emissive.g + lit.emissive.b) > 0);
+    });
+    if (glow) o.layers.enable(CITY_GLOW_LAYER);
+  });
+}
+
 type UnlitTowerMaterial = THREE.MeshBasicMaterial & { emissiveIntensity: number };
 function makeUnlitTowerMaterial(tex: THREE.Texture, intensity: number): UnlitTowerMaterial {
   const m = new THREE.MeshBasicMaterial({ map: tex, color: 0xffffff }) as UnlitTowerMaterial;
