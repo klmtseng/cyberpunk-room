@@ -1,0 +1,32 @@
+[
+  {
+    "view": "interior",
+    "base": "docs/perf/baseline/interior.png",
+    "cand": "docs/perf/neg_dim_fixtures/interior.png",
+    "threshold": 0.02,
+    "pixel_delta": 10,
+    "base_stddev": 47.24,
+    "cand_stddev": 43.22,
+    "diff_pixels": 799303,
+    "total_pixels": 921600,
+    "diff_ratio": 0.867299,
+    "max_delta": 86,
+    "verdict": "FAIL",
+    "reason": "diff_ratio 86.7299% > 2%"
+  },
+  {
+    "view": "window_city",
+    "base": "docs/perf/baseline/window_city.png",
+    "cand": "docs/perf/neg_dim_fixtures/window_city.png",
+    "threshold": 0.05,
+    "pixel_delta": 10,
+    "base_stddev": 23.43,
+    "cand_stddev": 23.37,
+    "diff_pixels": 50924,
+    "total_pixels": 921600,
+    "diff_ratio": 0.055256,
+    "max_delta": 55,
+    "verdict": "FAIL",
+    "reason": "diff_ratio 5.5256% > 5%"
+  }
+]
