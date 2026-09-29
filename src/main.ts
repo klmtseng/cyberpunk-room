@@ -1138,7 +1138,8 @@ async function boot() {
 
 
 
-  setWeather('light');
+  // (was: setWeather('light') — redundant with the device default, and it
+  // clobbered a weather value restored from a #room= share link)
 
   // real-world weather for the smart mirror: IP geolocation → open-meteo
   // (both keyless + CORS-friendly); refreshed every 20 minutes

@@ -1,0 +1,206 @@
+{
+  "shots": {
+    "window_light": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "weather": "light",
+      "layers": [
+        {
+          "name": "PrecipRainNear",
+          "visible": true,
+          "amount": 0.45,
+          "instances": 15000,
+          "boxMinZ": 8.2,
+          "minReachableZ": 7.443
+        },
+        {
+          "name": "PrecipRainFar",
+          "visible": true,
+          "amount": 0.45,
+          "instances": 26000,
+          "boxMinZ": 13,
+          "minReachableZ": 10.365
+        },
+        {
+          "name": "PrecipSnowNear",
+          "visible": false,
+          "amount": 0,
+          "instances": 6000,
+          "boxMinZ": 7.8,
+          "minReachableZ": 7.71
+        },
+        {
+          "name": "PrecipSnowFar",
+          "visible": false,
+          "amount": 0,
+          "instances": 12000,
+          "boxMinZ": 13,
+          "minReachableZ": 12.67
+        }
+      ]
+    },
+    "window_heavy": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "weather": "heavy",
+      "layers": [
+        {
+          "name": "PrecipRainNear",
+          "visible": true,
+          "amount": 0.9999750300386308,
+          "instances": 15000,
+          "boxMinZ": 8.2,
+          "minReachableZ": 7.443
+        },
+        {
+          "name": "PrecipRainFar",
+          "visible": true,
+          "amount": 0.9999750300386308,
+          "instances": 26000,
+          "boxMinZ": 13,
+          "minReachableZ": 10.365
+        },
+        {
+          "name": "PrecipSnowNear",
+          "visible": false,
+          "amount": 0,
+          "instances": 6000,
+          "boxMinZ": 7.8,
+          "minReachableZ": 7.71
+        },
+        {
+          "name": "PrecipSnowFar",
+          "visible": false,
+          "amount": 0,
+          "instances": 12000,
+          "boxMinZ": 13,
+          "minReachableZ": 12.67
+        }
+      ]
+    },
+    "window_snow": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "weather": "snow",
+      "layers": [
+        {
+          "name": "PrecipRainNear",
+          "visible": false,
+          "amount": 4.5398796128007473e-05,
+          "instances": 15000,
+          "boxMinZ": 8.2,
+          "minReachableZ": 7.443
+        },
+        {
+          "name": "PrecipRainFar",
+          "visible": false,
+          "amount": 4.5398796128007473e-05,
+          "instances": 26000,
+          "boxMinZ": 13,
+          "minReachableZ": 10.365
+        },
+        {
+          "name": "PrecipSnowNear",
+          "visible": true,
+          "amount": 0.9999546000702374,
+          "instances": 6000,
+          "boxMinZ": 7.8,
+          "minReachableZ": 7.71
+        },
+        {
+          "name": "PrecipSnowFar",
+          "visible": true,
+          "amount": 0.9999546000702374,
+          "instances": 12000,
+          "boxMinZ": 13,
+          "minReachableZ": 12.67
+        }
+      ]
+    },
+    "indoor_heavy": {
+      "pose": {
+        "pos": [
+          -1.5,
+          1.7,
+          -2.5
+        ],
+        "yaw": 3.2615926500000003,
+        "pitch": 0.02
+      },
+      "weather": "heavy",
+      "layers": [
+        {
+          "name": "PrecipRainNear",
+          "visible": true,
+          "amount": 0.9999546021313396,
+          "instances": 15000,
+          "boxMinZ": 8.2,
+          "minReachableZ": 7.443
+        },
+        {
+          "name": "PrecipRainFar",
+          "visible": true,
+          "amount": 0.9999546021313396,
+          "instances": 26000,
+          "boxMinZ": 13,
+          "minReachableZ": 10.365
+        },
+        {
+          "name": "PrecipSnowNear",
+          "visible": false,
+          "amount": 4.539786860887861e-05,
+          "instances": 6000,
+          "boxMinZ": 7.8,
+          "minReachableZ": 7.71
+        },
+        {
+          "name": "PrecipSnowFar",
+          "visible": false,
+          "amount": 4.539786860887861e-05,
+          "instances": 12000,
+          "boxMinZ": 13,
+          "minReachableZ": 12.67
+        }
+      ]
+    }
+  },
+  "restore": {
+    "legacy_heavy": {
+      "want": "heavy",
+      "got": "heavy",
+      "ok": true
+    },
+    "legacy_off": {
+      "want": "off",
+      "got": "off",
+      "ok": true
+    },
+    "snow": {
+      "want": "snow",
+      "got": "snow",
+      "ok": true
+    }
+  },
+  "console_errors": []
+}

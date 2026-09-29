@@ -101,12 +101,12 @@ export const WINDOW_Z_LIMIT = 7.3;
 // glow behind them instead of reading as white glow sticks.
 export const LAYERS: Record<'rainNear' | 'rainFar' | 'snowNear' | 'snowFar', LayerParams> = {
   rainNear: {
-    count: 9000, seed: 0x5eed01, speed: 17, len: 0.75, width: 0.014, wobble: 0, drift: 2.2,
+    count: 15000, seed: 0x5eed01, speed: 17, len: 0.75, width: 0.014, wobble: 0, drift: 2.2,
     boxMin: [-24, -18, 8.2], box: [48, 40, 10], fade: [7, 11.5],
-    color: 0x9fb8d8, opacity: 0.42, round: false,
+    color: 0x9fb8d8, opacity: 0.5, round: false,
   },
   rainFar: {
-    count: 14000, seed: 0x5eed03, speed: 20, len: 2.6, width: 0.07, wobble: 0, drift: 2.2,
+    count: 26000, seed: 0x5eed03, speed: 20, len: 2.6, width: 0.07, wobble: 0, drift: 2.2,
     boxMin: [-90, -70, 13], box: [180, 140, 77], fade: [45, 80],
     color: 0x7c93b8, opacity: 0.22, round: false,
   },

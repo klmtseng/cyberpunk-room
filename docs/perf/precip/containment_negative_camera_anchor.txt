@@ -1,0 +1,1538 @@
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.148 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.450 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.225 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.503 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.219 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.512 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.198 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.210 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.152 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.521 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.212 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.152 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.526 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.518 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.193 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.531 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.201 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.519 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.527 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.148 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.450 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.225 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.503 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.219 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.512 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.198 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.210 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.152 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.521 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.212 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.152 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.526 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.518 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.193 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.531 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.201 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.519 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.527 < 7.3
+FAIL A q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=0.3 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.626 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.252 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.602 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.586 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.292 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.234 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.620 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.241 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.585 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.324 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.253 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.627 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.575 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.249 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.563 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.317 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.570 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.606 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.517 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.626 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.252 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.602 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.586 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.292 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.234 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.620 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.241 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.585 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.324 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.253 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.627 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.575 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.249 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.563 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.317 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.570 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.606 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.517 < 7.3
+FAIL A q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=0.3 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.748 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.077 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.807 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.763 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.123 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.084 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.111 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.812 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.753 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.070 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.820 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.076 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.749 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.109 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.086 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.758 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.748 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.077 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.807 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.763 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.123 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.084 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.111 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.812 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.753 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.070 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.820 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.076 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.749 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.109 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.086 < 7.3
+FAIL A q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=0.3 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.758 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.024 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.322 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.011 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.326 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.714 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.314 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.737 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -31.974 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.312 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.022 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.047 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.330 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.727 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.714 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.004 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.024 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.322 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.011 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.326 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.714 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.314 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.737 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -31.974 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.312 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.022 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.047 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.330 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.727 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.714 < 7.3
+FAIL A q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=0.3 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.004 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.497 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.525 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.211 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.222 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.519 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.526 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.518 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.223 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.532 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.531 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.497 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.525 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.211 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.222 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.519 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.526 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.518 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.223 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.532 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.517 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.531 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.635 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.632 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.316 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.626 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.255 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.585 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.325 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.581 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.324 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.617 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.573 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.635 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.632 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.316 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.626 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.255 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.585 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.325 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.581 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.324 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.617 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.573 < 7.3
+FAIL A q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.827 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.123 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.090 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.830 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.125 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.754 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.086 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.820 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.822 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.827 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.123 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.090 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.830 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.125 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.754 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.086 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.820 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.822 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.331 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.710 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.014 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.328 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.324 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.312 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.022 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.332 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.713 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.331 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.710 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.014 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.328 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.324 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.312 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.022 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.332 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.713 < 7.3
+FAIL A q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.530 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.528 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.529 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.226 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.222 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.532 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.533 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipRainNear: sampled min vertex z -0.155 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipRainFar: sampled min vertex z -35.530 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipRainFar: sampled min vertex z -35.528 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=0.37 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipRainFar: sampled min vertex z -35.529 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowNear: sampled min vertex z 0.511 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=1 PrecipSnowFar: sampled min vertex z -33.226 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipRainFar: sampled min vertex z -35.527 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowNear: sampled min vertex z 0.510 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=7.3 PrecipSnowFar: sampled min vertex z -33.222 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipRainNear: sampled min vertex z -0.154 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=60 PrecipSnowFar: sampled min vertex z -33.228 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipRainFar: sampled min vertex z -35.534 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=613.2 PrecipSnowFar: sampled min vertex z -33.229 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainNear: sampled min vertex z -0.156 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipRainFar: sampled min vertex z -35.532 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowNear: sampled min vertex z 0.516 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=3600.5 PrecipSnowFar: sampled min vertex z -33.230 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: minReachableZ -0.157 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainNear: sampled min vertex z -0.157 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: minReachableZ -35.535 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipRainFar: sampled min vertex z -35.533 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: minReachableZ 0.510 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowNear: sampled min vertex z 0.512 < 7.3
+FAIL A q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: minReachableZ -33.230 < 7.3
+FAIL B q=1.5 cam=0,1.7,5.6 t=86400.25 PrecipSnowFar: sampled min vertex z -33.200 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.635 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.634 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.627 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.586 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.325 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.587 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipRainFar: sampled min vertex z -37.635 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainNear: sampled min vertex z -2.254 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipRainFar: sampled min vertex z -37.634 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=0.37 PrecipSnowFar: sampled min vertex z -35.323 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipRainFar: sampled min vertex z -37.627 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=1 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowNear: sampled min vertex z -1.586 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=7.3 PrecipSnowFar: sampled min vertex z -35.325 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowNear: sampled min vertex z -1.588 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=60 PrecipSnowFar: sampled min vertex z -35.322 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipRainFar: sampled min vertex z -37.622 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowNear: sampled min vertex z -1.589 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=613.2 PrecipSnowFar: sampled min vertex z -35.330 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainNear: sampled min vertex z -2.256 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipRainFar: sampled min vertex z -37.633 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowNear: sampled min vertex z -1.590 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=3600.5 PrecipSnowFar: sampled min vertex z -35.329 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: minReachableZ -2.257 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainNear: sampled min vertex z -2.257 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: minReachableZ -37.635 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipRainFar: sampled min vertex z -37.631 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: minReachableZ -1.590 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowNear: sampled min vertex z -1.587 < 7.3
+FAIL A q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: minReachableZ -35.330 < 7.3
+FAIL B q=1.5 cam=1.5,1.7,3.5 t=86400.25 PrecipSnowFar: sampled min vertex z -35.328 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.827 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.135 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.090 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.830 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.125 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.825 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.135 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipRainFar: sampled min vertex z -47.130 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=0.37 PrecipSnowFar: sampled min vertex z -44.827 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipRainFar: sampled min vertex z -47.135 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=1 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=1 PrecipSnowFar: sampled min vertex z -44.828 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipRainFar: sampled min vertex z -47.132 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowNear: sampled min vertex z -11.090 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=7.3 PrecipSnowFar: sampled min vertex z -44.830 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipRainFar: sampled min vertex z -47.125 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=60 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=60 PrecipSnowFar: sampled min vertex z -44.829 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipRainNear: sampled min vertex z -11.755 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipRainFar: sampled min vertex z -47.134 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowNear: sampled min vertex z -11.088 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=613.2 PrecipSnowFar: sampled min vertex z -44.825 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainNear: sampled min vertex z -11.757 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipRainFar: sampled min vertex z -47.133 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowNear: sampled min vertex z -11.089 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=3600.5 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainNear: minReachableZ -11.757 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainNear: sampled min vertex z -11.756 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainFar: minReachableZ -47.135 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipRainFar: sampled min vertex z -47.135 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowNear: minReachableZ -11.090 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowNear: sampled min vertex z -11.087 < 7.3
+FAIL A q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowFar: minReachableZ -44.830 < 7.3
+FAIL B q=1.5 cam=-5,5,-6 t=86400.25 PrecipSnowFar: sampled min vertex z -44.824 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.331 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.710 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.015 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.328 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.318 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.024 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.332 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.713 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0 PrecipSnowFar: sampled min vertex z -32.027 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipRainFar: sampled min vertex z -34.331 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowNear: sampled min vertex z 1.710 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=0.37 PrecipSnowFar: sampled min vertex z -32.015 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipRainFar: sampled min vertex z -34.328 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=1 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=7.3 PrecipSnowFar: sampled min vertex z -32.029 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipRainFar: sampled min vertex z -34.333 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=60 PrecipSnowFar: sampled min vertex z -32.023 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainNear: sampled min vertex z 1.044 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipRainFar: sampled min vertex z -34.318 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowNear: sampled min vertex z 1.711 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=613.2 PrecipSnowFar: sampled min vertex z -32.024 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainNear: sampled min vertex z 1.045 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipRainFar: sampled min vertex z -34.332 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowNear: sampled min vertex z 1.716 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=3600.5 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: minReachableZ 1.043 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainNear: sampled min vertex z 1.043 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: minReachableZ -34.335 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipRainFar: sampled min vertex z -34.329 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: minReachableZ 1.710 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowNear: sampled min vertex z 1.713 < 7.3
+FAIL A q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: minReachableZ -32.030 < 7.3
+FAIL B q=1.5 cam=5.5,0.5,6.8 t=86400.25 PrecipSnowFar: sampled min vertex z -32.028 < 7.3
+precip containment: 6 passed, 1536 failed
+RESULT precip_containment: FAIL
