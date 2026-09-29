@@ -255,20 +255,26 @@ def main():
     ap.add_argument('--weather', choices=['off', 'light', 'heavy', 'snow'], default='off',
                     help='weather state during measurement (default off = A-stage baseline '
                          'behaviour; use heavy/snow to measure precipitation cost)')
+    ap.add_argument('--port', type=int, default=PORT,
+                    help='dev-server port (default 5190; the script starts/stops its own vite if none is listening)')
+    ap.add_argument('--lcd', choices=['off', 'water'],
+                    help='window LCD device state during measurement (default: not touched, i.e. the '
+                         'app default off; "water" also waits 2.5 s virtual for the fade-in)')
     args = ap.parse_args()
+    port = args.port
 
     out_dir = Path(args.out) / args.label
     out_dir.mkdir(parents=True, exist_ok=True)
 
     vite = None
-    if not port_open(PORT):
-        log(f'starting vite on {PORT}')
+    if not port_open(port):
+        log(f'starting vite on {port}')
         vite = subprocess.Popen(
-            ['npx', 'vite', '--port', str(PORT), '--strictPort', '--host', '127.0.0.1'],
+            ['npx', 'vite', '--port', str(port), '--strictPort', '--host', '127.0.0.1'],
             cwd=ROOT, stdout=open('/tmp/perfA-vite.log', 'w'), stderr=subprocess.STDOUT,
             start_new_session=True)
         for _ in range(120):
-            if port_open(PORT):
+            if port_open(port):
                 break
             time.sleep(0.25)
         else:
@@ -288,7 +294,7 @@ def main():
 
 
 def run(args, out_dir):
-    base = f'http://127.0.0.1:{PORT}'
+    base = f'http://127.0.0.1:{args.port}'
     commit = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True,
                             text=True).stdout.strip()
     dirty = bool(subprocess.run(['git', 'status', '--porcelain', '--', 'src'], cwd=ROOT,
@@ -328,6 +334,12 @@ def run(args, out_dir):
                 time.sleep(0.1)
             log(f'neon hook ready after {time.time() - t0:.1f}s')
             page.evaluate(f"() => window.neon.setWeather('{args.weather}')")
+            if args.lcd is not None:
+                page.evaluate(f"() => window.neon.windowDisplay.set('{args.lcd}')")
+                page.evaluate('() => window.__perf.step(150, 1000/60, null)')  # past the 2.2 s fade-in
+                result['lcd'] = args.lcd
+                result['lcd_stats_after_fade'] = page.evaluate('() => window.neon.windowDisplay.stats()')
+                log(f'window LCD {args.lcd}: {result["lcd_stats_after_fade"]}')
             # let async image/texture loads settle: wait network idle, stepping dt=0 frames
             quiet = 0
             last = None
