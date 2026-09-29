@@ -2,7 +2,8 @@ export type QualityPreset = 'low' | 'medium' | 'high' | 'ultra';
 
 export interface QualitySettings {
   preset: QualityPreset;
-  rainCount: number;
+  /** GPU precipitation (rain/snow) particle-count multiplier — see world/precip.ts */
+  precipQuality: number;
   shadowMapSize: number;
   enableShadows: boolean;
   enableBloom: boolean;
@@ -43,7 +44,7 @@ export interface HardwareInfo {
 // previous values were ultra 4096, high 1024, medium 512, low off.
 const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
   ultra: {
-    rainCount: 30000, shadowMapSize: 0, enableShadows: false,
+    precipQuality: 1.4, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: true,
     enableSSR: true, enablePlanarReflection: true, pixelRatio: 1.5,
     buildingCount: 900, vehicleCount: 100,
@@ -52,7 +53,7 @@ const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
     enableDOF: true,
   },
   high: {
-    rainCount: 10000, shadowMapSize: 0, enableShadows: false,
+    precipQuality: 1.0, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: true,
     enableSSR: false, enablePlanarReflection: true, pixelRatio: 1.0,
     buildingCount: 650, vehicleCount: 75,
@@ -61,7 +62,7 @@ const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
     enableDOF: true,
   },
   medium: {
-    rainCount: 5000, shadowMapSize: 0, enableShadows: false,
+    precipQuality: 0.6, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: false,
     enableSSR: false, enablePlanarReflection: true, pixelRatio: 1.0,
     buildingCount: 420, vehicleCount: 55,
@@ -70,7 +71,7 @@ const PRESETS: Record<QualityPreset, Omit<QualitySettings, 'preset'>> = {
     enableDOF: true,
   },
   low: {
-    rainCount: 1500, shadowMapSize: 0, enableShadows: false,
+    precipQuality: 0.3, shadowMapSize: 0, enableShadows: false,
     enableBloom: true, enableChromaticAberration: false,
     enableSSR: false, enablePlanarReflection: false, pixelRatio: 0.62,
     buildingCount: 260, vehicleCount: 34,
@@ -144,7 +145,7 @@ export function settingsFor(preset: QualityPreset): QualitySettings {
 
 // Fields that can be applied to a live EngineCtx without tearing down or
 // rebuilding any geometry, particle systems, or city mesh.
-// NOTE: as of Aug 2026 all four presets differ in buildingCount / rainCount /
+// NOTE: as of Aug 2026 all four presets differ in buildingCount / precipQuality /
 // vehicleCount, so switching between any two named presets always falls into
 // the reload branch. This constant exists so that future callers (power-save
 // mode, mobile downgrade) can flip individual fields at runtime without a page

@@ -7,7 +7,7 @@ import { initXR } from './engine/xr';
 import { installLighting, bakeEnvFromCity } from './world/lighting';
 import { buildRoom } from './world/room';
 import { buildCity } from './world/city';
-import { buildRain } from './world/weather';
+import { createPrecip } from './world/precip';
 import { FPControls } from './player/fp-controls';
 import { InteractSystem } from './player/interact';
 import { createInputOwner } from './player/input_owner';
@@ -93,7 +93,8 @@ async function boot() {
   resetEditableRegistry(); // T3: reset before any builder (buildRoom, buildProps, etc.)
   const room = buildRoom(ctx);
   const city = buildCity(ctx);
-  const rain = buildRain(ctx);
+  // GPU rain/snow (ported from hakoniwa/core/precip.js), boxed outside the window wall
+  const precip = createPrecip(ctx.scene, { quality: settings.precipQuality });
   // Volumetric god-rays (M3) — gated by preset (HD 4000 stays at 0 sources).
   // Inserts into composer chain before bloom; anchors come from the city
   // build (rotating holo ring, holo octahedron, searchlight).
@@ -289,17 +290,22 @@ async function boot() {
   }).catch((e) => console.warn('[mosaic] load failed', e));
 
   // ---------- weather state (terminal-controllable) ----------
-  let weatherLevel: 'off' | 'light' | 'heavy' = 'light';
+  type WeatherLevel = 'off' | 'light' | 'heavy' | 'snow';
+  let weatherLevel: WeatherLevel = 'light';
+  // rainValue drives the glass-drop overlay + rain audio (0 while snowing);
+  // precipTarget drives the GPU particles (eased inside precip.update).
   let rainValue = 0.8;
+  const precipTarget = { rain: 0.45, snow: 0 };
   // raw scene applier — RoomState owns the canonical value; everyone else
   // (E-press, terminal, URL restore, future sync) goes through setWeather.
-  const applyWeather = (level: 'off' | 'light' | 'heavy') => {
+  const applyWeather = (level: WeatherLevel) => {
     weatherLevel = level;
-    rainValue = level === 'off' ? 0 : level === 'light' ? 0.8 : 1.9;
-    rain.setIntensity(Math.max(rainValue, 0.0001));
-    rain.rain.visible = level !== 'off';
+    rainValue = level === 'light' ? 0.8 : level === 'heavy' ? 1.9 : 0;
+    precipTarget.rain = level === 'light' ? 0.45 : level === 'heavy' ? 1 : 0;
+    precipTarget.snow = level === 'snow' ? 1 : 0;
+    city.setAutoLightning(level !== 'snow');
   };
-  const setWeather = (level: 'off' | 'light' | 'heavy') => {
+  const setWeather = (level: WeatherLevel) => {
     roomState.set('weather', level);
   };
 
@@ -340,8 +346,9 @@ async function boot() {
     `${location.origin}${location.pathname}#room=${roomState.encode()}`;
 
   registerDevice({
-    id: 'weather', value: 'light', states: ['off', 'light', 'heavy'],
-    apply: (v) => applyWeather(v as 'off' | 'light' | 'heavy'),
+    // 'snow' appended last: old share tokens (off/light/heavy) still restore
+    id: 'weather', value: 'light', states: ['off', 'light', 'heavy', 'snow'],
+    apply: (v) => applyWeather(v as WeatherLevel),
   });
   registerDevice({
     id: 'curtain', value: false, states: [false, true],
@@ -663,7 +670,7 @@ async function boot() {
       const next = settingsFor(p);
       if (needsReload(settings, next)) {
         // One or more fields require geometry rebuild (e.g. buildingCount,
-        // rainCount, vehicleCount differ between all four named presets as of
+        // precipQuality, vehicleCount differ between all four named presets as of
         // Aug 2026) — fall back to a full reload. The live path below will be
         // exercised once a future caller (power-save, mobile downgrade) creates
         // a custom QualitySettings that only touches LIVE_FIELDS.
@@ -678,13 +685,18 @@ async function boot() {
     isFlickerOn: () => city.isFlickerOn(),
     triggerBrownout: () => city.triggerBrownout(),
     triggerThunder: () => {
+      // no thunder-snow: lightning/thunder are suppressed while it snows
+      if (weatherLevel === 'snow') return t('flash.thunder.snow');
       city.triggerLightning();
       ambience.thunder();
-      // duck the rain for 250ms via the existing setIntensity API; restore
-      // afterward to whatever the current weather level called for.
-      const restore = rainValue;
-      rain.setIntensity(restore * 0.4);
-      window.setTimeout(() => rain.setIntensity(restore), 250);
+      // duck the rain for 250ms (particle density eases down and back up)
+      const restore = precipTarget.rain;
+      precipTarget.rain = restore * 0.4;
+      window.setTimeout(() => {
+        if (weatherLevel === 'light' || weatherLevel === 'heavy') {
+          precipTarget.rain = weatherLevel === 'light' ? 0.45 : 1;
+        }
+      }, 250);
       return t('flash.thunder');
     },
     setCinema: (on) => setCinema(on),
@@ -779,8 +791,9 @@ async function boot() {
     interact.flash(on ? t('flash.record.on') : t('flash.record.off'));
   }, 2.4);
   interact.add(room.windowPlane, t('prompt.window'), () => {
-    setWeather(weatherLevel === 'off' ? 'light' : weatherLevel === 'light' ? 'heavy' : 'off');
-    interact.flash(`${t('flash.rain.prefix')}${weatherLevel}`);
+    setWeather(weatherLevel === 'off' ? 'light' : weatherLevel === 'light' ? 'heavy'
+      : weatherLevel === 'heavy' ? 'snow' : 'off');
+    interact.flash(weatherLevel === 'snow' ? t('flash.snow') : `${t('flash.rain.prefix')}${weatherLevel}`);
   }, 3.0);
   // ------- drink / drunk state -------
   // Bar drink raises drunkLevel; the update loop applies a head-roll sway +
@@ -1530,7 +1543,7 @@ async function boot() {
     }
     room.update(t);
     city.update(t, dt);
-    rain.update(dt);
+    precip.update(t, dt, precipTarget, ctx.camera);
     props.update(t, dt);
     // window-glass rain overlay (M1): drops + condensation animate from
     // the same rainValue source-of-truth; curtain occlusion fades them out

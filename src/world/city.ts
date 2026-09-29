@@ -28,6 +28,8 @@ export interface CityRig {
   triggerBrownout: () => string;
   /** visual flash from above (rim flash) — coupled to thunder; auto-decays */
   triggerLightning: () => void;
+  /** gate the automatic lightning timer (off while it snows — no thunder-snow) */
+  setAutoLightning: (on: boolean) => void;
 }
 
 // The room sits ~150m above street level. The vista: glowing street grid far
@@ -1470,6 +1472,7 @@ export function buildCity(ctx: EngineCtx): CityRig {
   // own schedule for atmosphere)
   let brownoutCooldown = 30 + Math.random() * 60;
   let lightningCooldown = 60 * (4 + Math.random() * 4);
+  let autoLightning = true;
 
   const update = (t: number, dt: number) => {
     for (const f of updaters) f(t, dt);
@@ -1513,7 +1516,7 @@ export function buildCity(ctx: EngineCtx): CityRig {
       lightningCooldown -= dt;
       if (lightningCooldown <= 0) {
         lightningCooldown = 60 * (4 + Math.random() * 4);
-        triggerLightning();
+        if (autoLightning) triggerLightning();
       }
     }
   };
@@ -1551,6 +1554,7 @@ export function buildCity(ctx: EngineCtx): CityRig {
     isFlickerOn: () => flickerOn,
     triggerBrownout,
     triggerLightning,
+    setAutoLightning: (on: boolean) => { autoLightning = on; },
   };
 }
 

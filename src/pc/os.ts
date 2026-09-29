@@ -5,7 +5,7 @@ import { t } from '../lib/i18n';
 // the in-room PC. Vanilla TS window manager; no framework needed.
 
 export interface GameAPI {
-  setWeather: (level: 'off' | 'light' | 'heavy') => void;
+  setWeather: (level: 'off' | 'light' | 'heavy' | 'snow') => void;
   getWeather: () => string;
   cycleNeon: () => string;
   toggleCurtain: () => boolean;
@@ -534,7 +534,7 @@ export class CyberOS {
           t('term.help.clear'),
         ].join('\n');
       case 'weather':
-        if (arg === 'off' || arg === 'light' || arg === 'heavy') {
+        if (arg === 'off' || arg === 'light' || arg === 'heavy' || arg === 'snow') {
           this.api.setWeather(arg);
           return t('term.weather.set.prefix') + arg;
         }

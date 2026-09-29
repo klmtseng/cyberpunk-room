@@ -55,8 +55,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'flash.record.on': '♫ 黑膠轉動中…',
     'flash.record.off': '黑膠停止',
 
-    'prompt.window': '切換雨勢',
+    'prompt.window': '切換天氣(雨/雪)',
     'flash.rain.prefix': '🌧 雨勢:',
+    'flash.snow': '❄ 窗外開始下雪',
 
     'prompt.bar': '調一杯酒',
     'flash.bar': '🍸 NEON COLA + 合成龍舌蘭…乾杯!',
@@ -200,6 +201,7 @@ const dict: Record<Lang, Record<string, string>> = {
 
     // ── thunder ──
     'flash.thunder': '⚡ 閃電 + 滾雷,雨聲短暫減弱',
+    'flash.thunder.snow': '❄ 正在下雪——雪夜不打雷',
 
     // ── IRIS lines ──
     'iris.0': '夜城的雨,下得比你的截止日還準時。',
@@ -241,7 +243,7 @@ const dict: Record<Lang, Record<string, string>> = {
     'term.help.av': '── 影音投影 ──',
     'term.help.gallery': '── 藝廊 / 圖書 ──',
     'term.help.sys': '── 系統 / 彩蛋 ──',
-    'term.help.weather': 'weather <off|light|heavy>   控制窗外雨勢',
+    'term.help.weather': 'weather <off|light|heavy|snow>   控制窗外雨雪',
     'term.help.curtain': 'curtain                     電動窗簾升/降',
     'term.help.neon': 'neon                        切換窗邊霓虹燈色',
     'term.help.light': 'light                       燈光情境 (標準/閱讀/影院/派對/全暗)',
@@ -270,9 +272,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'term.help.viola': 'viola                       開啟 VIOLA.ARCHIVE 家庭錄音',
     'term.help.whoami': 'whoami / ls / cat <檔名>    終端機假裝有檔案',
     'term.help.clear': 'clear                       清螢幕',
-    'term.weather.set.prefix': '> 天候控制:雨勢 ',
-    'term.weather.get.prefix': '目前雨勢: ',
-    'term.weather.get.suffix': ' (用法: weather off|light|heavy)',
+    'term.weather.set.prefix': '> 天候控制:',
+    'term.weather.get.prefix': '目前天候: ',
+    'term.weather.get.suffix': ' (用法: weather off|light|heavy|snow)',
     'term.neon.prefix': '> 霓虹色 → ',
     'term.curtain.close': '> 窗簾:下降中…',
     'term.curtain.open': '> 窗簾:上升中…',
@@ -495,8 +497,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'flash.record.on': '♫ Vinyl spinning…',
     'flash.record.off': 'Vinyl stopped',
 
-    'prompt.window': 'Change rain intensity',
+    'prompt.window': 'Change weather (rain/snow)',
     'flash.rain.prefix': '🌧 Rain: ',
+    'flash.snow': '❄ Snow is falling outside',
 
     'prompt.bar': 'Mix a drink',
     'flash.bar': '🍸 NEON COLA + synthetic tequila… cheers!',
@@ -640,6 +643,7 @@ const dict: Record<Lang, Record<string, string>> = {
 
     // ── thunder ──
     'flash.thunder': '⚡ Lightning + thunder — rain briefly quiets',
+    'flash.thunder.snow': '❄ It\'s snowing — no thunder tonight',
 
     // ── IRIS lines ──
     'iris.0': 'The rain in Night City is more punctual than your deadlines.',
@@ -681,7 +685,7 @@ const dict: Record<Lang, Record<string, string>> = {
     'term.help.av': '── A/V Projection ──',
     'term.help.gallery': '── Gallery / Library ──',
     'term.help.sys': '── System / Easter eggs ──',
-    'term.help.weather': 'weather <off|light|heavy>   control rain outside',
+    'term.help.weather': 'weather <off|light|heavy|snow>   control rain/snow outside',
     'term.help.curtain': 'curtain                     raise/lower electric curtain',
     'term.help.neon': 'neon                        cycle window neon colour',
     'term.help.light': 'light                       lighting mood (standard/reading/cinema/party/dark)',
@@ -710,9 +714,9 @@ const dict: Record<Lang, Record<string, string>> = {
     'term.help.viola': 'viola                       open VIOLA.ARCHIVE family recordings',
     'term.help.whoami': 'whoami / ls / cat <file>    terminal pretends there are files',
     'term.help.clear': 'clear                       clear the screen',
-    'term.weather.set.prefix': '> Weather control: rain ',
-    'term.weather.get.prefix': 'Current rain: ',
-    'term.weather.get.suffix': ' (usage: weather off|light|heavy)',
+    'term.weather.set.prefix': '> Weather control: ',
+    'term.weather.get.prefix': 'Current weather: ',
+    'term.weather.get.suffix': ' (usage: weather off|light|heavy|snow)',
     'term.neon.prefix': '> Neon colour → ',
     'term.curtain.close': '> Curtain: closing…',
     'term.curtain.open': '> Curtain: opening…',

@@ -45,11 +45,11 @@ function ok(cond: boolean, msg: string) {
   ok(!needsReload(a, b), 'enableBloom toggle → live');
 }
 
-// ── extra: only rainCount changes → reload ───────────────────────────────
+// ── extra: only precipQuality changes → reload ───────────────────────────
 {
   const a = settingsFor('high');
-  const b = { ...a, rainCount: 1 };
-  ok(needsReload(a, b), 'rainCount change → reload');
+  const b = { ...a, precipQuality: 0.5 };
+  ok(needsReload(a, b), 'precipQuality change → reload');
 }
 
 // ── extra: vehicleCount changes → reload ─────────────────────────────────
