@@ -1,0 +1,32 @@
+[
+  {
+    "view": "interior",
+    "base": "docs/perf/b_reflector_glow/interior.png",
+    "cand": "docs/perf/c_no_shadows/interior.png",
+    "threshold": 0.02,
+    "pixel_delta": 10,
+    "base_stddev": 47.24,
+    "cand_stddev": 47.24,
+    "diff_pixels": 0,
+    "total_pixels": 921600,
+    "diff_ratio": 0.0,
+    "max_delta": 0,
+    "verdict": "PASS",
+    "reason": "diff_ratio 0.0000% <= 2%"
+  },
+  {
+    "view": "window_city",
+    "base": "docs/perf/b_reflector_glow/window_city.png",
+    "cand": "docs/perf/c_no_shadows/window_city.png",
+    "threshold": 0.05,
+    "pixel_delta": 10,
+    "base_stddev": 23.39,
+    "cand_stddev": 23.39,
+    "diff_pixels": 0,
+    "total_pixels": 921600,
+    "diff_ratio": 0.0,
+    "max_delta": 5,
+    "verdict": "PASS",
+    "reason": "diff_ratio 0.0000% <= 5%"
+  }
+]
