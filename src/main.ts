@@ -22,6 +22,7 @@ import { ROOM_BOUNDS } from './world/room';
 import { buildProps } from './world/props';
 import { createEntityHost } from './world/entity';
 import { barLanternEntity, deskLanternEntity } from './entities/lanterns';
+import { windowDisplayEntity } from './entities/window_display';
 import { loadLoungeSofas } from './world/lounge_sofas';
 import { buildFlipMosaic, type FlipMosaic } from './world/flip_mosaic';
 import { CyberOS } from './pc/os';
@@ -390,6 +391,11 @@ async function boot() {
   };
   void entities.mountAsync(barLanternEntity(lanternFx), 'barLantern');
   void entities.mountAsync(deskLanternEntity(lanternFx), 'deskLantern');
+  // window LCD (off by default; builds its water sim + render target only when on)
+  const windowDisplay = windowDisplayEntity({
+    renderer: ctx.renderer, scene: ctx.scene, windowPlane: room.windowPlane, fx: lanternFx,
+  });
+  entities.mount(windowDisplay.entity);
 
   // Mount touch controls AFTER interact exists. Only adds listeners +
   // touches DOM when IS_TOUCH is true; no-op on desktop (the joystick
@@ -631,6 +637,15 @@ async function boot() {
     cycleDeskLantern: () => {
       const v = entities.use('deskLantern');
       return v === undefined ? t('rpc.not.loaded') : String(v);
+    },
+    windowDisplay: (arg?: string) => {
+      if (arg === undefined) {
+        const v = entities.use('windowDisplay');
+        return v === undefined ? t('rpc.not.loaded') : String(v);
+      }
+      if (arg !== 'off' && arg !== 'water') return t('term.lcd.usage');
+      roomState.set('windowDisplay', arg);
+      return String(roomState.get('windowDisplay'));
     },
     cycleMosaic: () => mosaic?.reveal() ?? t('rpc.not.loaded'),
     cycleHoloTint: () => props.tv.cycleHoloTint(),
@@ -1358,6 +1373,12 @@ async function boot() {
       getWeather: () => weatherLevel,
       // placement audit: flags meshes embedded in walls, floating, or overlapping
       audit: () => runPlacementAudit(),
+      // window LCD: state goes through RoomState like every device; stats() = sim/RT lifecycle counters
+      windowDisplay: {
+        set: (v: string) => roomState.set('windowDisplay', v),
+        get: () => roomState.get('windowDisplay'),
+        stats: () => windowDisplay.stats(),
+      },
       ctx,
       room,
       editable: { list: () => listEditableIds(), get: (id: string) => getEditable(id) },

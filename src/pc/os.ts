@@ -12,6 +12,8 @@ export interface GameAPI {
   cycleHolo: () => string;
   toggleLantern: () => boolean;
   cycleDeskLantern: () => string;
+  /** window LCD: no arg = cycle, 'off' | 'water' = set. Returns the new mode or a usage line */
+  windowDisplay: (arg?: string) => string;
   cycleMosaic: () => string;
   cycleHoloTint: () => string;
   /** TV mode on the mosaic wall. Pass undefined to cycle videos; 'off' to exit. */
@@ -499,6 +501,7 @@ export class CyberOS {
           t('term.help.lights'),
           t('term.help.lantern'),
           t('term.help.desklamp'),
+          t('term.help.lcd'),
           t('term.help.wash'),
           '',
           t('term.help.visual'),
@@ -551,6 +554,8 @@ export class CyberOS {
           : t('term.lantern.off');
       case 'desklamp': case 'desklight':
         return t('term.desklamp.prefix') + this.api.cycleDeskLantern();
+      case 'lcd': case 'windowlcd':
+        return t('term.lcd.prefix') + this.api.windowDisplay(arg || undefined);
       case 'mosaic':
         return t('term.mosaic.prefix') + this.api.cycleMosaic();
       case 'holotint': case 'holocolor': case 'tint':
