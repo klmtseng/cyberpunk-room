@@ -336,6 +336,14 @@ def run(args, out_dir):
             page.evaluate(f"() => window.neon.setWeather('{args.weather}')")
             if args.lcd is not None:
                 page.evaluate(f"() => window.neon.windowDisplay.set('{args.lcd}')")
+                if args.lcd != 'off':
+                    # the water module is a dynamic import: step single frames until it has loaded
+                    t2 = time.time()
+                    while not page.evaluate('() => (window.__perf.step(1, 1000/60, null),'
+                                            ' window.neon.windowDisplay.stats().contentAlive)'):
+                        if time.time() - t2 > 60:
+                            raise SystemExit('window LCD content never loaded')
+                        time.sleep(0.1)
                 page.evaluate('() => window.__perf.step(150, 1000/60, null)')  # past the 2.2 s fade-in
                 result['lcd'] = args.lcd
                 result['lcd_stats_after_fade'] = page.evaluate('() => window.neon.windowDisplay.stats()')
@@ -376,6 +384,14 @@ def run(args, out_dir):
                 cpu = timing['times']
                 syn = timing['synced']
                 info = page.evaluate(INFO_JS)
+                if args.lcd is not None:
+                    # the LCD content renders at 30 fps: a single-frame renderer.info sample lands on
+                    # either kind of frame, so also record a 2-frame total (= one content frame + one not)
+                    info['two_frame_total'] = page.evaluate("""() => {
+                      const info = window.neon.ctx.renderer.info; info.autoReset = false; info.reset();
+                      window.__perf.step(2, 1000 / 60, null);
+                      const r = { draw_calls: info.render.calls, triangles: info.render.triangles };
+                      info.autoReset = true; return r; }""")
                 up0 = page.evaluate('() => window.__perf.uploads()')
                 page.evaluate('() => window.__perf.step(60, 1000/60, null)')
                 up1 = page.evaluate('() => window.__perf.uploads()')

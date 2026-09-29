@@ -1,0 +1,169 @@
+{
+  "shots": {
+    "window_city_off": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "mode": "off",
+      "stats": {
+        "contentCreated": 0,
+        "contentRenders": 0,
+        "contentAlive": false,
+        "panelAlive": false,
+        "fade": 0
+      }
+    },
+    "window_city_on": {
+      "pose": {
+        "pos": [
+          0.0,
+          1.7,
+          5.6
+        ],
+        "yaw": 3.14159265,
+        "pitch": -0.3
+      },
+      "mode": "water",
+      "stats": {
+        "contentCreated": 1,
+        "contentRenders": 76,
+        "contentAlive": true,
+        "panelAlive": true,
+        "fade": 1
+      }
+    },
+    "interior_to_window_off": {
+      "pose": {
+        "pos": [
+          0.8,
+          1.7,
+          1.0
+        ],
+        "yaw": 3.02159265,
+        "pitch": 0.1
+      },
+      "mode": "off",
+      "stats": {
+        "contentCreated": 0,
+        "contentRenders": 0,
+        "contentAlive": false,
+        "panelAlive": false,
+        "fade": 0
+      }
+    },
+    "interior_to_window_on": {
+      "pose": {
+        "pos": [
+          0.8,
+          1.7,
+          1.0
+        ],
+        "yaw": 3.02159265,
+        "pitch": 0.1
+      },
+      "mode": "water",
+      "stats": {
+        "contentCreated": 1,
+        "contentRenders": 76,
+        "contentAlive": true,
+        "panelAlive": true,
+        "fade": 1
+      }
+    },
+    "closeup_off": {
+      "pose": {
+        "pos": [
+          0.9,
+          1.75,
+          6.72
+        ],
+        "yaw": 3.14159265,
+        "pitch": 0.0
+      },
+      "mode": "off",
+      "stats": {
+        "contentCreated": 0,
+        "contentRenders": 0,
+        "contentAlive": false,
+        "panelAlive": false,
+        "fade": 0
+      }
+    },
+    "closeup_on": {
+      "pose": {
+        "pos": [
+          0.9,
+          1.75,
+          6.72
+        ],
+        "yaw": 3.14159265,
+        "pitch": 0.0
+      },
+      "mode": "water",
+      "stats": {
+        "contentCreated": 1,
+        "contentRenders": 76,
+        "contentAlive": true,
+        "panelAlive": true,
+        "fade": 1
+      }
+    },
+    "oblique_off": {
+      "pose": {
+        "pos": [
+          3.2,
+          1.7,
+          6.2
+        ],
+        "yaw": 1.9415926500000003,
+        "pitch": 0.05
+      },
+      "mode": "off",
+      "stats": {
+        "contentCreated": 0,
+        "contentRenders": 0,
+        "contentAlive": false,
+        "panelAlive": false,
+        "fade": 0
+      }
+    },
+    "oblique_on": {
+      "pose": {
+        "pos": [
+          3.2,
+          1.7,
+          6.2
+        ],
+        "yaw": 1.9415926500000003,
+        "pitch": 0.05
+      },
+      "mode": "water",
+      "stats": {
+        "contentCreated": 1,
+        "contentRenders": 76,
+        "contentAlive": true,
+        "panelAlive": true,
+        "fade": 1
+      }
+    }
+  },
+  "restore": {
+    "want": "water",
+    "got": "water",
+    "stats": {
+      "contentCreated": 1,
+      "contentRenders": 16,
+      "contentAlive": true,
+      "panelAlive": true,
+      "fade": 0.23484848484848506
+    },
+    "ok": true
+  },
+  "console_errors": []
+}

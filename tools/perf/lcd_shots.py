@@ -38,6 +38,18 @@ POSES = {
 STATS_JS = '() => window.neon.windowDisplay.stats()'
 
 
+def wait_content(page, limit=60):
+    """The water module is a dynamic import: it resolves between evaluate() calls, not inside a
+    synchronous step() loop, so step single frames until the content exists."""
+    t0 = time.time()
+    while not page.evaluate('() => (window.__perf.step(1, 1000/60, null),'
+                            ' window.neon.windowDisplay.stats().contentAlive)'):
+        if time.time() - t0 > limit:
+            return False
+        time.sleep(0.1)
+    return True
+
+
 def main():
     # a `timeout` SIGTERM must still run the finally-blocks below (vite + browser shutdown)
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
@@ -93,6 +105,7 @@ def main():
                 if not args.skip_restore:
                     page = new_page()
                     boot(page, base, '#room=' + token({'weather': 'off', 'windowDisplay': 'water'}))
+                    wait_content(page)
                     page.evaluate('() => window.__perf.step(30, 1000/60, null)')
                     got = page.evaluate('() => window.neon.windowDisplay.get()')
                     st = page.evaluate(STATS_JS)
@@ -109,6 +122,8 @@ def main():
                     page.evaluate(M.SETUP_VIEW_JS, pose)
                     for mode, tag in (('off', 'off'), ('water', 'on')):
                         page.evaluate(f"() => window.neon.windowDisplay.set('{mode}')")
+                        if mode != 'off':
+                            wait_content(page)
                         # 2.5 s virtual at 60 Hz: past the 2.2 s fade-in / 1.4 s fade-out
                         page.evaluate('() => window.__perf.step(150, 1000/60, null)')
                         png = base64.b64decode(page.evaluate(M.SHOT_JS).split(',')[1])
@@ -126,7 +141,15 @@ def main():
             vite.wait(timeout=10)
         except subprocess.TimeoutExpired:
             os.killpg(vite.pid, 9)
-    (out / 'shots.json').write_text(json.dumps(res, indent=2, ensure_ascii=False) + '\n')
+    # runs can be split per pose (--only) and accumulate into one shots.json
+    prev_path = out / 'shots.json'
+    merged = res
+    if prev_path.exists():
+        prev = json.loads(prev_path.read_text())
+        merged = {'shots': {**prev.get('shots', {}), **res['shots']},
+                  'restore': res['restore'] if not res['restore'].get('skipped') else prev.get('restore', res['restore']),
+                  'console_errors': res['console_errors']}
+    prev_path.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + '\n')
     offs_clean = all(not s['stats']['contentAlive'] and not s['stats']['panelAlive']
                      for k, s in res['shots'].items() if k.endswith('_off'))
     ons_live = all(s['stats']['contentAlive'] and s['stats']['panelAlive']
