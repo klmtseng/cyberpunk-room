@@ -164,7 +164,7 @@ export function createWindowDisplay(o: WindowDisplayOptions): WindowDisplay {
     const m = new THREE.Mesh(new THREE.PlaneGeometry(o.width, o.height), mat);
     m.rotation.y = Math.PI;                 // face the room (-z)
     m.position.copy(o.center);
-    m.renderOrder = 1;                      // after the glass (0), before the rain film (2)
+    m.renderOrder = 11;                     // after everything outside the glass (city scanlines 2, rain/snow 10), before the rain film (12)
     m.name = 'WindowLCD';
     m.frustumCulled = true;
     m.raycast = () => {};                   // never steals E-press / editor picks from the window

@@ -242,7 +242,7 @@ export function buildRoom(ctx: EngineCtx): RoomBuild {
     // 1cm inside the glass plane (room-side) so the shader composites in
     // front of the transmission layer when viewed from the living area.
     rainPlane.position.set(0, winY0 + winH/2, D/2 - 0.035);
-    rainPlane.renderOrder = 2;       // after the transparent glass
+    rainPlane.renderOrder = 12;      // indoor side of the glass: after outdoor rain/snow (10) and the window LCD (11)
     rainPlane.name = 'WindowRainOverlay';
     group.add(rainPlane);
   }
