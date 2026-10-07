@@ -15,3 +15,6 @@ public/assets/music/**
 # audit module which is imported by both main.ts and tools/gate/check_wall_clip.mjs
 src/dev/*
 !src/dev/placement_audit.ts
+
+# perf screenshots stay local (kept out of public history 2026-10-07); metrics/json/reports are tracked
+docs/perf/**/*.png
